@@ -166,12 +166,12 @@ For older browsers, the fallback `<img>` element is used.
 
 ### Image Format Support
 
-| Format | Chrome | Firefox | Safari | Edge | Benefits |
-|--------|--------|---------|--------|------|----------|
-| AVIF   | 85+    | 93+     | 16+    | ✗    | Best compression (~50% smaller than JPEG) |
-| WebP   | ✓      | ✓       | 14+    | ✓    | 25-35% smaller than JPEG |
-| JPEG   | ✓      | ✓       | ✓      | ✓    | Universal support |
-| PNG    | ✓      | ✓       | ✓      | ✓    | Universal, transparency support |
+| Format | Chrome | Firefox | Safari | Edge  | Benefits |
+|--------|--------|---------|--------|-------|----------|
+| AVIF   | 85+    | 93+     | 16+    | 121+  | Best compression (~50% smaller than JPEG) |
+| WebP   | ✓      | ✓       | 14+    | ✓     | 25-35% smaller than JPEG |
+| JPEG   | ✓      | ✓       | ✓      | ✓     | Universal support |
+| PNG    | ✓      | ✓       | ✓      | ✓     | Universal, transparency support |
 
 ### Use Cases for Picture Element
 
