@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Audio Tag Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        audio {
+            width: 100%;
+            margin: 20px 0;
+        }
+        .info {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Audio Tag Examples</h1>
+    
+    <div class="info">
+        <h2>Basic Audio with Multiple Sources</h2>
+        <p>The browser will use the first supported format.</p>
+    </div>
+    
+    <audio controls>
+        <source src="audio/sample.mp3" type="audio/mpeg">
+        <source src="audio/sample.ogg" type="audio/ogg">
+        <source src="audio/sample.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="info">
+        <h2>Audio with Preload and Loop</h2>
+        <p>This audio preloads metadata and loops continuously.</p>
+    </div>
+    
+    <audio controls preload="metadata" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+        <source src="audio/background.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="info">
+        <h2>Audio with Autoplay (Muted)</h2>
+        <p>Note: Most browsers require muted attribute for autoplay to work.</p>
+    </div>
+    
+    <audio controls autoplay muted>
+        <source src="audio/intro.mp3" type="audio/mpeg">
+        <source src="audio/intro.webm" type="audio/webm">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="info">
+        <h2>Supported Audio Formats</h2>
+        <ul>
+            <li><strong>MP3</strong> - Widely supported across all browsers</li>
+            <li><strong>OGG</strong> - Supported in Firefox, Chrome, Opera</li>
+            <li><strong>WAV</strong> - Uncompressed, larger file size, widely supported</li>
+            <li><strong>WebM</strong> - Open format, good compression, modern browser support</li>
+        </ul>
+    </div>
+</body>
+</html>
