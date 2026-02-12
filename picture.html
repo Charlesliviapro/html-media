@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Picture Tag Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        picture {
+            display: block;
+            margin: 20px 0;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .info {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .example {
+            margin: 30px 0;
+            border: 2px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Picture Tag Examples</h1>
+    
+    <div class="info">
+        <h2>Responsive Images with Multiple Sources</h2>
+        <p>The picture element allows you to define multiple sources for different screen sizes and formats.</p>
+    </div>
+    
+    <div class="example">
+        <h3>Example 1: Responsive Image with Different Resolutions</h3>
+        <picture>
+            <source media="(min-width: 1200px)" srcset="images/hero-large.jpg">
+            <source media="(min-width: 768px)" srcset="images/hero-medium.jpg">
+            <source media="(min-width: 480px)" srcset="images/hero-small.jpg">
+            <img src="images/hero-fallback.jpg" alt="Hero image with responsive sizing">
+        </picture>
+    </div>
+    
+    <div class="example">
+        <h3>Example 2: Modern Image Formats with Fallback</h3>
+        <p>Serve WebP and AVIF for modern browsers, with JPEG fallback.</p>
+        <picture>
+            <source type="image/avif" srcset="images/photo.avif">
+            <source type="image/webp" srcset="images/photo.webp">
+            <source type="image/jpeg" srcset="images/photo.jpg">
+            <img src="images/photo.jpg" alt="Photo with modern format support">
+        </picture>
+    </div>
+    
+    <div class="example">
+        <h3>Example 3: Art Direction</h3>
+        <p>Different images for different screen sizes (not just different resolutions).</p>
+        <picture>
+            <source media="(min-width: 1024px)" srcset="images/landscape-wide.jpg">
+            <source media="(min-width: 768px)" srcset="images/landscape-medium.jpg">
+            <img src="images/landscape-portrait.jpg" alt="Landscape with art direction">
+        </picture>
+    </div>
+    
+    <div class="example">
+        <h3>Example 4: Retina/High-DPI Displays</h3>
+        <p>Serve higher resolution images for high-DPI displays.</p>
+        <picture>
+            <source 
+                srcset="images/product-1x.jpg 1x, 
+                        images/product-2x.jpg 2x, 
+                        images/product-3x.jpg 3x">
+            <img src="images/product-1x.jpg" alt="Product image for retina displays">
+        </picture>
+    </div>
+    
+    <div class="example">
+        <h3>Example 5: Combining Format and Resolution</h3>
+        <p>The most comprehensive approach combining modern formats with responsive sizing.</p>
+        <picture>
+            <source 
+                type="image/webp" 
+                media="(min-width: 1024px)" 
+                srcset="images/banner-large.webp">
+            <source 
+                type="image/webp" 
+                media="(min-width: 768px)" 
+                srcset="images/banner-medium.webp">
+            <source 
+                type="image/webp" 
+                srcset="images/banner-small.webp">
+            <source 
+                media="(min-width: 1024px)" 
+                srcset="images/banner-large.jpg">
+            <source 
+                media="(min-width: 768px)" 
+                srcset="images/banner-medium.jpg">
+            <img src="images/banner-small.jpg" alt="Banner with comprehensive source options">
+        </picture>
+    </div>
+    
+    <div class="info">
+        <h2>Key Benefits of the Picture Element</h2>
+        <ul>
+            <li><strong>Format Selection</strong> - Serve modern formats like WebP and AVIF with automatic fallback</li>
+            <li><strong>Responsive Images</strong> - Different image sizes for different screen widths</li>
+            <li><strong>Art Direction</strong> - Different images (not just sizes) for different contexts</li>
+            <li><strong>Bandwidth Optimization</strong> - Serve appropriate image sizes to save data</li>
+            <li><strong>High-DPI Support</strong> - Provide sharp images for retina displays</li>
+        </ul>
+        
+        <h3>Image Format Support</h3>
+        <ul>
+            <li><strong>AVIF</strong> - Best compression, newest format, growing support (Chrome, Firefox, Safari 16+)</li>
+            <li><strong>WebP</strong> - Excellent compression, widely supported in modern browsers</li>
+            <li><strong>JPEG</strong> - Universal support, good for photographs</li>
+            <li><strong>PNG</strong> - Universal support, best for graphics with transparency</li>
+        </ul>
+    </div>
+</body>
+</html>
